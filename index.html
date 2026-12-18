@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BERRY¿ | Official</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 20%, #35105d 0%, transparent 48%),
+    radial-gradient(ellipse at 10% 90%, #180b38 0%, transparent 45%),
+    #050509;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    120deg,
+    transparent 0px,
+    transparent 80px,
+    #a855f708 81px,
+    transparent 83px
+  );
+  pointer-events: none;
+}
+
+header {
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ffffff18;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: #d9a5ff;
+}
+
+.menu {
+  color: #aaa;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+main {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.tag {
+  color: #c68aff;
+  letter-spacing: 6px;
+  font-size: 11px;
+  margin-bottom: 22px;
+}
+
+h1 {
+  font-size: clamp(65px, 14vw, 125px);
+  font-weight: 1000;
+  letter-spacing: -5px;
+  background: linear-gradient(
+    120deg,
+    #ffffff,
+    #c58aff,
+    #7523c9,
+    #ffffff
+  );
+  background-size: 250%;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: shine 5s infinite linear;
+  filter: drop-shadow(0 0 25px #9d4dff70);
+}
+
+@keyframes shine {
+  to { background-position: 250% center; }
+}
+
+.slogan {
+  margin-top: 20px;
+  color: #d0c4dd;
+  font-size: 13px;
+  letter-spacing: 4px;
+}
+
+.line {
+  width: 100px;
+  height: 2px;
+  background: #a855f7;
+  margin: 30px auto;
+  box-shadow: 0 0 20px #a855f7;
+}
+
+.desc {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 300px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.social {
+  text-decoration: none;
+  color: white;
+  border: 1px solid #a855f755;
+  background: #ffffff08;
+  padding: 15px 22px;
+  border-radius: 12px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.social:hover {
+  background: #8b35ce;
+  box-shadow: 0 0 25px #a855f7;
+  transform: translateY(-5px);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #666;
+  font-size: 11px;
+  letter-spacing: 2px;
+  border-top: 1px solid #ffffff15;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BERRY¿</div>
+  <div class="menu">OFFICIAL WEBSITE</div>
+</header>
+
+<main>
+  <div class="tag">WELCOME TO MY WORLD</div>
+
+  <h1>BERRY¿</h1>
+
+  <div class="slogan">
+    KENDİ DÜNYAM. KENDİ KURALLARIM.
+  </div>
+
+  <div class="line"></div>
+
+  <p class="desc">
+    Burası benim dünyam.<br>
+    Tarzım, hikâyem ve benim kurallarım.
+  </p>
+
+  <div class="socials">
+    <a class="social"
+       href="https://instagram.com/Berryy_445844"
+       target="_blank">INSTAGRAM ↗</a>
+
+    <a class="social"
+       href="https://tiktok.com/@q_4444444444"
+       target="_blank">TIKTOK ↗</a>
+
+    <a class="social"
+       href="https://wa.me/"
+       target="_blank">WHATSAPP ↗</a>
+  </div>
+</main>
+
+<footer>
+  © 2026 BERRY¿ — ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>
